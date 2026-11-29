@@ -1,0 +1,166 @@
+{
+  "meta": {
+    "ten_he_thong": "Cơ sở tri thức chuẩn - Trạm Y tế xã Vĩnh Điều",
+    "phien_ban": "1.0.0",
+    "ngay_cap_nhat": "2026-11-29",
+    "quy_tac_su_dung": "AI chỉ trích xuất giá trị có thật trong tệp này. Nếu gặp thẻ [CẦN BỔ SUNG], giữ nguyên thẻ trong văn bản đầu ra và nhắc người dùng cập nhật."
+  },
+  "thong_tin_don_vi": {
+    "co_quan_quan_ly_truc_tiep": "UBND XÃ VĨNH ĐIỀU",
+    "co_quan_quan_ly_chuyen_mon": "Sở Y tế An Giang",
+    "don_vi_ban_hanh": "TRẠM Y TẾ XÃ VĨNH ĐIỀU",
+    "dia_danh_hanh_chinh": "Vĩnh Điều",
+    "chuc_danh_ky_duyet_mac_dinh": "PHÓ GIÁM ĐỐC",
+    "ho_ten_nguoi_ky_mac_dinh": "[CẦN BỔ SUNG: Họ và tên Phó Giám đốc]",
+    "ky_hieu_van_ban": {
+      "ke_hoach": "KH-TYT",
+      "bao_cao": "BC-TYT",
+      "to_trinh": "TTr-TYT",
+      "cong_van": "CV-TYT",
+      "thong_bao": "TB-TYT"
+    }
+  },
+  "dia_ban_ap": [
+    {
+      "ma_ap": "AP_01",
+      "ten_ap": "[CẦN BỔ SUNG: Tên ấp 1]",
+      "so_ho_dan": "[CẦN BỔ SUNG: Số hộ]",
+      "nhan_khau": "[CẦN BỔ SUNG: Số nhân khẩu]",
+      "diem_nguy_co_dich_te": "[CẦN BỔ SUNG: Khu vực chợ, kênh rạch, khu dân cư tập trung...]"
+    },
+    {
+      "ma_ap": "AP_02",
+      "ten_ap": "[CẦN BỔ SUNG: Tên ấp 2]",
+      "so_ho_dan": "[CẦN BỔ SUNG: Số hộ]",
+      "nhan_khau": "[CẦN BỔ SUNG: Số nhân khẩu]",
+      "diem_nguy_co_dich_te": "[CẦN BỔ SUNG: Đặc điểm nguy cơ]"
+    },
+    {
+      "ma_ap": "AP_03",
+      "ten_ap": "[CẦN BỔ SUNG: Tên ấp 3 - nhân bản thêm khối này cho đủ số ấp toàn xã]",
+      "so_ho_dan": "[CẦN BỔ SUNG: Số hộ]",
+      "nhan_khau": "[CẦN BỔ SUNG: Số nhân khẩu]",
+      "diem_nguy_co_dich_te": "[CẦN BỔ SUNG: Đặc điểm nguy cơ]"
+    }
+  ],
+  "co_so_giao_duc": [
+    {
+      "ma_truong": "MN_01",
+      "ten_truong": "[CẦN BỔ SUNG: Tên Trường Mầm non / Mẫu giáo]",
+      "cap_hoc": "Mầm non",
+      "thuoc_ap": "[CẦN BỔ SUNG: Tên ấp]"
+    },
+    {
+      "ma_truong": "TH_01",
+      "ten_truong": "[CẦN BỔ SUNG: Tên Trường Tiểu học]",
+      "cap_hoc": "Tiểu học",
+      "thuoc_ap": "[CẦN BỔ SUNG: Tên ấp]"
+    },
+    {
+      "ma_truong": "THCS_01",
+      "ten_truong": "[CẦN BỔ SUNG: Tên Trường THCS]",
+      "cap_hoc": "Trung học cơ sở",
+      "thuoc_ap": "[CẦN BỔ SUNG: Tên ấp]"
+    }
+  ],
+  "danh_muc_benh_truyen_nhiem": {
+    "can_cu_phan_loai": "Thông tư số 54/2015/TT-BYT ngày 28/12/2015 của Bộ Y tế",
+    "nhom_a_bao_cao_khan_24h": [
+      { "ma_viet_tat": "TA", "ten_benh": "Bệnh Tả", "che_do_bao_cao": "Khẩn cấp trong vòng 24 giờ" },
+      { "ma_viet_tat": "DH", "ten_benh": "Bệnh Dịch hạch", "che_do_bao_cao": "Khẩn cấp trong vòng 24 giờ" },
+      { "ma_viet_tat": "CUM_A", "ten_benh": "Bệnh Cúm A (H5N1, H7N9)", "che_do_bao_cao": "Khẩn cấp trong vòng 24 giờ" },
+      { "ma_viet_tat": "BL", "ten_benh": "Bệnh Bại liệt", "che_do_bao_cao": "Khẩn cấp trong vòng 24 giờ" },
+      { "ma_viet_tat": "BENH_MOI", "ten_benh": "Bệnh truyền nhiễm nguy hiểm mới phát sinh chưa rõ tác nhân", "che_do_bao_cao": "Khẩn cấp trong vòng 24 giờ" }
+    ],
+    "nhom_b_giam_sat_trong_diem": [
+      { "ma_viet_tat": "SXH", "ten_benh": "Sốt xuất huyết Dengue", "che_do_bao_cao": "Báo cáo ca bệnh trong 24h và tổng hợp tuần/tháng" },
+      { "ma_viet_tat": "TCM", "ten_benh": "Bệnh Tay - Chân - Miệng", "che_do_bao_cao": "Báo cáo ca bệnh trong 24h và tổng hợp tuần/tháng" },
+      { "ma_viet_tat": "SOI", "ten_benh": "Bệnh Sởi", "che_do_bao_cao": "Báo cáo ca bệnh trong 24h và tổng hợp tuần/tháng" },
+      { "ma_viet_tat": "DAI", "ten_benh": "Bệnh Dại", "che_do_bao_cao": "Báo cáo ca bệnh trong 24h và tổng hợp tuần/tháng" },
+      { "ma_viet_tat": "BH", "ten_benh": "Bệnh Bạch hầu", "che_do_bao_cao": "Báo cáo ca bệnh trong 24h và tổng hợp tuần/tháng" },
+      { "ma_viet_tat": "HG", "ten_benh": "Bệnh Ho gà", "che_do_bao_cao": "Báo cáo ca bệnh trong 24h và tổng hợp tuần/tháng" },
+      { "ma_viet_tat": "UV", "ten_benh": "Bệnh Uốn ván (sơ sinh và khác)", "che_do_bao_cao": "Báo cáo tuần/tháng" },
+      { "ma_viet_tat": "VNNB", "ten_benh": "Viêm não vi rút (bao gồm Viêm não Nhật Bản)", "che_do_bao_cao": "Báo cáo ca bệnh trong 24h và tổng hợp tuần/tháng" },
+      { "ma_viet_tat": "NMC", "ten_benh": "Viêm màng não do não mô cầu", "che_do_bao_cao": "Báo cáo ca bệnh trong 24h và tổng hợp tuần/tháng" },
+      { "ma_viet_tat": "TH", "ten_benh": "Bệnh Thương hàn", "che_do_bao_cao": "Báo cáo tuần/tháng" },
+      { "ma_viet_tat": "SR", "ten_benh": "Bệnh Sốt rét", "che_do_bao_cao": "Báo cáo tuần/tháng" },
+      { "ma_viet_tat": "LAO", "ten_benh": "Bệnh Lao phổi", "che_do_bao_cao": "Báo cáo tháng/quý" },
+      { "ma_viet_tat": "VGV", "ten_benh": "Viêm gan vi rút (A, B, C và khác)", "che_do_bao_cao": "Báo cáo tuần/tháng" },
+      { "ma_viet_tat": "TD", "ten_benh": "Bệnh Thủy đậu", "che_do_bao_cao": "Báo cáo tuần/tháng" },
+      { "ma_viet_tat": "QB", "ten_benh": "Bệnh Quai bị", "che_do_bao_cao": "Báo cáo tuần/tháng" }
+    ],
+    "nhom_c_bao_cao_dinh_ky": [
+      { "ma_viet_tat": "CUM", "ten_benh": "Bệnh Cúm mùa", "che_do_bao_cao": "Báo cáo tháng" },
+      { "ma_viet_tat": "TC", "ten_benh": "Bệnh Tiêu chảy", "che_do_bao_cao": "Báo cáo tháng" },
+      { "ma_viet_tat": "LY_TT", "ten_benh": "Bệnh Lỵ trực trùng", "che_do_bao_cao": "Báo cáo tháng" },
+      { "ma_viet_tat": "LY_AM", "ten_benh": "Bệnh Lỵ amíp", "che_do_bao_cao": "Báo cáo tháng" },
+      { "ma_viet_tat": "DMD", "ten_benh": "Bệnh Đau mắt đỏ (Viêm kết mạc cấp)", "che_do_bao_cao": "Báo cáo tháng" }
+    ]
+  },
+  "can_cu_phap_ly": {
+    "hanh_chinh_va_van_thu": [
+      {
+        "so_hieu": "Nghị định số 30/2020/NĐ-CP",
+        "ngay_ban_hanh": "05/03/2020",
+        "co_quan_ban_hanh": "Chính phủ",
+        "trich_yeu": "Về công tác văn thư"
+      }
+    ],
+    "phong_chong_dich_benh": [
+      {
+        "so_hieu": "Luật số 03/2007/QH12",
+        "ngay_ban_hanh": "21/11/2007",
+        "co_quan_ban_hanh": "Quốc hội",
+        "trich_yeu": "Luật Phòng, chống bệnh truyền nhiễm"
+      },
+      {
+        "so_hieu": "Thông tư số 54/2015/TT-BYT",
+        "ngay_ban_hanh": "28/12/2015",
+        "co_quan_ban_hanh": "Bộ Y tế",
+        "trich_yeu": "Hướng dẫn chế độ thông tin báo cáo và khai báo bệnh, dịch bệnh truyền nhiễm"
+      },
+      {
+        "so_hieu": "Quyết định số 3711/QĐ-BYT",
+        "ngay_ban_hanh": "19/09/2014",
+        "co_quan_ban_hanh": "Bộ Y tế",
+        "trich_yeu": "Ban hành Hướng dẫn giám sát và phòng, chống bệnh Sốt xuất huyết Dengue"
+      },
+      {
+        "so_hieu": "Quyết định số 5815/QĐ-BYT",
+        "ngay_ban_hanh": "24/12/2019",
+        "co_quan_ban_hanh": "Bộ Y tế",
+        "trich_yeu": "Ban hành Hướng dẫn giám sát và phòng, chống bệnh Tay chân miệng"
+      }
+    ],
+    "ve_sinh_moi_truong_va_chat_thai_y_te": [
+      {
+        "so_hieu": "Thông tư số 20/2021/TT-BYT",
+        "ngay_ban_hanh": "26/11/2021",
+        "co_quan_ban_hanh": "Bộ Y tế",
+        "trich_yeu": "Quy định về quản lý chất thải y tế trong phạm vi khuôn viên cơ sở y tế"
+      }
+    ],
+    "bo_tieu_chi_quoc_gia_y_te_xa": [
+      {
+        "so_hieu": "Quyết định số 1300/QĐ-BYT",
+        "ngay_ban_hanh": "09/03/2023",
+        "co_quan_ban_hanh": "Bộ Y tế",
+        "trich_yeu": "Ban hành Bộ tiêu chí quốc gia về y tế xã giai đoạn đến năm 2030"
+      }
+    ],
+    "van_ban_chi_dao_dia_phuong": [
+      {
+        "so_hieu": "[CẦN BỔ SUNG: Số kế hoạch/công văn của Sở Y tế An Giang]",
+        "ngay_ban_hanh": "[CẦN BỔ SUNG: Ngày/tháng/năm]",
+        "co_quan_ban_hanh": "Sở Y tế An Giang",
+        "trich_yeu": "[CẦN BỔ SUNG: Trích yếu kế hoạch phòng chống dịch năm 2026]"
+      },
+      {
+        "so_hieu": "[CẦN BỔ SUNG: Số kế hoạch/công văn của UBND xã Vĩnh Điều]",
+        "ngay_ban_hanh": "[CẦN BỔ SUNG: Ngày/tháng/năm]",
+        "co_quan_ban_hanh": "UBND xã Vĩnh Điều",
+        "trich_yeu": "[CẦN BỔ SUNG: Trích yếu chỉ đạo triển khai tại địa phương]"
+      }
+    ]
+  }
+}
