@@ -1,5 +1,8 @@
 ai-brain/              (kho riêng tư trên GitHub)
 ├── README.md          giới thiệu kho, cho người đọc
+
+| **Mọi tác vụ (Bắt buộc)** | `core/guardrails.md` và `core/personal-profile.md` | Nạp ràng buộc chống bịa số liệu, lịch báo cáo định kỳ, cấu trúc cột Excel và văn phong cá nhân. |
+
 ├── AGENTS.md          luật làm việc cho mọi AI và agent
 ├── profile.md         bạn là ai
 ├── preferences.md     bạn muốn AI làm việc và trả lời ra sao
